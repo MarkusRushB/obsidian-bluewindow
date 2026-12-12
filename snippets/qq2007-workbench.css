@@ -1,0 +1,85 @@
+/* Only the note with cssclasses: qq2007-workbench opts in. */
+.qq2007-workbench {
+  --workbench-line: #a8bed4;
+  --workbench-paper: #f4f8fd;
+  --workbench-band: #e3eef9;
+  --workbench-ink: #193854;
+  --workbench-link: #145b99;
+  --workbench-green: #378754;
+  --workbench-amber: #a76812;
+  --workbench-slate: #627f9a;
+}
+.theme-dark .qq2007-workbench {
+  --workbench-line: #496178;
+  --workbench-paper: #212d39;
+  --workbench-band: #2b3b4c;
+  --workbench-ink: #e3edf7;
+  --workbench-link: #a9d6ff;
+  --workbench-green: #80cd98;
+  --workbench-amber: #eab866;
+  --workbench-slate: #a6bad0;
+}
+.qq2007-workbench .inline-title {
+  margin-bottom: .55rem;
+  padding: .48rem .75rem;
+  border: 1px solid #315f96;
+  border-radius: 5px 5px 2px 2px;
+  background: linear-gradient(180deg, #538ec6, #316ca8 48%, #255b96 49%, #2a659e);
+  box-shadow: inset 0 1px #ffffff60;
+  color: #fff;
+  font-size: 1.18rem;
+}
+.qq2007-workbench .inline-title::before {
+  content: "";
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  margin-inline-end: .5rem;
+  vertical-align: -.18em;
+  width: 4px;
+  height: 4px;
+  margin: 0 22px 12px 0;
+  background: #fff;
+  box-shadow: 4px 0 #fff,8px 0 #fff,12px 0 #fff,0 4px #fff,4px 4px #85dcff,8px 4px #85dcff,12px 4px #fff,0 8px #fff,4px 8px #fff,8px 8px #fff,12px 8px #fff,4px 12px #fff;
+}
+.qq2007-workbench :is(h2, .HyperMD-header-2) {
+  padding: .18rem .5rem;
+  margin-block: .62rem .25rem;
+  border: 1px solid var(--workbench-line);
+  border-radius: 3px;
+  background: var(--workbench-band);
+  color: var(--workbench-ink);
+  font-size: 1rem;
+}
+.qq2007-workbench h2::before {
+  content: "";
+  display: inline-block;
+  width: .5rem;
+  height: .5rem;
+  margin-inline-end: .45rem;
+  border-radius: 50%;
+  background: var(--workbench-slate);
+  vertical-align: .1em;
+}
+.qq2007-workbench h2[data-heading="现在能做"]::before {
+  background: var(--workbench-green);
+}
+.qq2007-workbench h2[data-heading="等待"]::before {
+  background: var(--workbench-amber);
+}
+.qq2007-workbench .bases-view {
+  min-width: 0;
+  border: 1px solid var(--workbench-line);
+  border-radius: 3px;
+  background: var(--workbench-paper);
+  color: var(--workbench-ink);
+  font-size: .86rem;
+}
+.qq2007-workbench .bases-view a {
+  color: var(--workbench-link);
+}
+.qq2007-workbench .bases-table-container {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
