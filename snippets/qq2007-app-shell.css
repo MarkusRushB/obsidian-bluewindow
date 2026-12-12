@@ -1,0 +1,53 @@
+/* App chrome only. Dark mode keeps the selected Obsidian theme. */
+.theme-light {
+  --qq-shell-line: #9db9d6;
+  --qq-shell-ink: #173e62;
+  --qq-shell-highlight: #fff9;
+  --qq-shell-button: linear-gradient(#f8fcff, #c6ddf1);
+}
+.theme-light .workspace-tabs {
+  --tab-text-color: #173e62;
+  --tab-text-color-active: #123c66;
+  --tab-text-color-focused-active-current: #10355d;
+  --tab-background-active: #b9e2ff;
+  --tab-outline-color: var(--qq-shell-line);
+}
+.theme-light .workspace-tab-header-container {
+  background: linear-gradient(#c3e1f7 0%, #97c2e8 49%, #83b0dc 50%, #a9cce9 100%);
+  box-shadow: inset 0 1px var(--qq-shell-highlight);
+}
+.theme-light .workspace-tab-header:not(.is-active):hover .workspace-tab-header-inner {
+  background-color: #e7f5ffb0;
+}
+.theme-light .workspace-tab-header.is-active {
+  background: linear-gradient(#e7f8ff, #b9e2ff 48%, #98ccf7 49%, #cceaff);
+  box-shadow: inset 0 1px var(--qq-shell-highlight);
+}
+.theme-light .workspace-split.mod-left-split {
+  --background-secondary: #eaf1f8;
+  --background-modifier-hover: #d8e9f8;
+  --background-modifier-active-hover: #c7e2f8;
+  --nav-item-background-active: #cce5fa;
+  --nav-item-color-active: #173e62;
+}
+.theme-light .workspace-split.mod-left-split .workspace-leaf-content {
+  background: linear-gradient(90deg, #e8f0f8, #f3f7fb);
+}
+.theme-light :is(.workspace-tab-header-container, .nav-header, .view-header) .clickable-icon:hover {
+  background: var(--qq-shell-button);
+  box-shadow: inset 0 0 0 1px var(--qq-shell-line);
+  color: var(--qq-shell-ink);
+}
+.theme-light .view-header {
+  background: linear-gradient(#f9fcff, #eaf3fc);
+}
+.theme-light .metadata-container {
+  border: 1px solid #c1d5e9;
+  border-radius: 4px;
+  background: #f6faff;
+}
+.theme-light .status-bar {
+  background: linear-gradient(#f5faff, #dbeafa);
+  border-color: var(--qq-shell-line);
+  color: var(--qq-shell-ink);
+}
